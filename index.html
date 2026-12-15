@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1A0F45">
+<meta name="color-scheme" content="light dark">
+<title>Simple Sentences, To Be &amp; Present Simple · IELTS 3.5 · Aurelia Academy</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14102B;--mu:#675F84;--bg:#F5F3FB;--line:#E3DDF3;--p:#5B2BD0;--pd:#2D1478;--lav:#EEE9FF;--gold:#C9A25B;--ok:#0F7F5A;--okb:#E5F6EE;--no:#C12E4A;--nob:#FDECEF;--card:#fff;--hd:#2D1478;--f:"Montserrat",system-ui,"Segoe UI",Arial,sans-serif}
+@media(prefers-color-scheme:dark){:root{--ink:#EEEAFF;--mu:#A99FCE;--bg:#0D0824;--line:#2B2255;--lav:#2A1F57;--card:#171039;--hd:#D2C3FF;--p:#9272F2;--okb:#0F3A2B;--nob:#3C1526}}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;min-height:100dvh;display:flex;flex-direction:column;background:radial-gradient(800px 380px at 100% 0,rgba(124,77,235,.1),transparent 70%),var(--bg);color:var(--ink);font:500 15.5px/1.65 var(--f);padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);-webkit-font-smoothing:antialiased}
+button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}button:disabled{cursor:default}
+:focus-visible{outline:3px solid #8E6BF0;outline-offset:2px}
+#app{flex:1;width:100%}
+.mk{flex:none;width:34px;height:34px;border-radius:11px;background:linear-gradient(135deg,#C9A25B,#F3DFAE);color:#2D1478;display:grid;place-items:center;font-weight:800}
+.bn,.ft{display:flex;gap:12px;align-items:center;padding:12px max(16px,calc((100% - 780px)/2));background:#120833;color:#fff;font-size:13px}
+.bn b{letter-spacing:.26em;font-size:12px}.bn small{display:block;color:#CDBBFF;font-size:11px}
+.ft{justify-content:center;border-top:3px solid var(--gold)}.ft b{color:var(--gold)}
+body.q .bn{display:none}
+.hero{color:#fff;padding:clamp(40px,8vw,96px) clamp(18px,5vw,72px) clamp(70px,9vw,110px);background:radial-gradient(600px 360px at 90% -10%,rgba(201,162,91,.4),transparent 60%),radial-gradient(560px 420px at 0 100%,rgba(124,77,235,.55),transparent 60%),linear-gradient(160deg,#150A3D,#2D1478 62%,#120833);position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px) 0 0/44px 44px;-webkit-mask-image:linear-gradient(#000,transparent 85%);mask-image:linear-gradient(#000,transparent 85%)}
+.hero>*{position:relative;max-width:780px;margin-left:auto;margin-right:auto}
+.br{display:inline-block;font-weight:800;letter-spacing:.22em;font-size:11px;color:#F3DFAE;border:1px solid rgba(243,223,174,.45);border-radius:999px;padding:6px 14px}
+.hero h1{font:800 clamp(34px,6.4vw,66px)/1.05 var(--f);letter-spacing:-.035em;margin:20px 0 16px}.hero h1 i{font-style:normal;color:#CDBBFF;font-weight:700}
+.hero p{max-width:560px;color:#DCD2FB;margin:0 0 26px}
+.card{display:flex;flex-wrap:wrap;gap:16px;align-items:center;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);border-radius:24px;padding:18px;backdrop-filter:blur(10px)}
+#nm{flex:1 1 240px;padding:14px 18px;border-radius:999px;border:0;font-size:16px;background:#fff;color:#16102E}
+.rk{flex:1 1 200px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#D9CEFA}.rk b{display:block;font:800 26px var(--f);letter-spacing:0;color:#F3DFAE}
+.bar{height:6px;border-radius:9px;background:rgba(255,255,255,.18);margin-top:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--gold);border-radius:9px}
+.map{max-width:820px;margin:-44px auto 0;padding:0 clamp(14px,4vw,28px) 70px;display:grid;gap:12px;position:relative}
+.tile{display:flex;align-items:center;gap:16px;text-align:left;width:100%;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:16px 18px;box-shadow:0 18px 40px -28px rgba(45,20,120,.55);transition:.25s}
+.tile:hover:not(:disabled){transform:translateY(-3px);border-color:#B79BF5}
+.tile b{display:block;font:700 17px var(--f)}.tile small{color:var(--mu);font-size:12.5px}.tile>span:nth-child(2){flex:1}
+.tn{flex:none;width:46px;height:46px;border-radius:16px;background:var(--lav);color:var(--p);display:grid;place-items:center;font:800 17px var(--f)}
+.tile.nx{border-color:var(--p);box-shadow:0 0 0 4px rgba(91,43,208,.16)}.tile.dn .tn{background:var(--ok);color:#fff}.tile.lk{opacity:.5;cursor:not-allowed;box-shadow:none}
+.tile.fin{background:linear-gradient(135deg,#2D1478,#5B2BD0);color:#fff;border:0}.tile.fin small{color:#DCD0FF}.tile.fin .tn{background:rgba(255,255,255,.18);color:#fff}
+.sr{font-size:13px;font-weight:800;color:var(--p);white-space:nowrap}
+.rs{display:block;margin:8px auto 0;border:0;background:none;color:var(--mu);font-size:12px;text-decoration:underline}
+.tb{position:sticky;top:0;z-index:5;display:flex;gap:12px;align-items:center;padding:12px max(14px,calc((100% - 780px)/2));background:var(--bg);border-bottom:1px solid var(--line)}
+.tb .mk{width:30px;height:30px;font-size:13px}.tbn{font-weight:800;letter-spacing:.22em;font-size:11px;color:var(--hd);white-space:nowrap}
+.bk{flex:none;border:1px solid var(--line);background:var(--card);border-radius:50%;width:38px;height:38px}
+.pg{flex:1;height:8px;border-radius:9px;background:var(--line);overflow:hidden}.pg i{display:block;height:100%;background:linear-gradient(90deg,var(--p),var(--gold));transition:width .5s}
+.cbx{min-width:44px;font-weight:800;color:var(--p);text-align:right;font-size:13px}
+.qc,.res{max-width:820px;margin:0 auto;padding:28px clamp(14px,4vw,28px) 90px}.res{max-width:700px;text-align:center;padding-top:40px}
+.mt{font-size:12px;font-weight:800;letter-spacing:.08em;color:var(--p)}
+.qc h2{font:700 clamp(20px,3.2vw,26px)/1.4 var(--f);margin:8px 0 18px}.qc h2.big{font-size:clamp(28px,5vw,40px);letter-spacing:-.02em}
+.bi{border-left:4px solid var(--gold);background:var(--card);border-radius:0 16px 16px 0;padding:12px 16px;margin:0 0 16px}.bi p{margin:0}
+.vi{color:var(--mu);font-size:13.5px;margin-top:6px!important}.vi b{background:var(--lav);color:var(--p);font-size:10px;letter-spacing:.1em;border-radius:6px;padding:2px 6px;margin-right:8px}
+.gd{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:4px 20px 16px;margin-bottom:14px}.gd h3{font:700 18px var(--f);color:var(--hd)}.gd p{margin:8px 0}.gd .bi{background:none;padding:0 0 0 14px}
+.gx{color:var(--hd);background:var(--lav);border-radius:12px;padding:8px 12px;font-size:14px}
+.er{background:var(--nob);color:var(--no);border-radius:12px;padding:8px 12px;font-size:14px}
+.il{background:linear-gradient(135deg,#FFF7E0,#FBEFC9);color:#5a4208;border-radius:12px;padding:8px 12px;font-size:14px}
+.ck{display:flex;gap:12px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 16px;margin-bottom:10px}.ck input{width:20px;height:20px;margin-top:3px;accent-color:#5B2BD0}.ck .bi{border:0;padding:0;margin:0;background:none}
+.vg{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.vw{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 14px;font-size:14px}.vw b{font-size:17px;color:var(--hd)}.vw small{color:var(--p);font-weight:700}.vw p{margin:2px 0}.vw em{color:var(--mu);font-size:12px}
+.sp{border:0;background:var(--lav);border-radius:50%;width:28px;height:28px;margin-left:4px}
+.ps{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--p);border-radius:16px;padding:14px 18px;margin:0 0 16px;font-size:14.5px;line-height:1.75}.ps b{font-size:11px;letter-spacing:.1em;color:var(--p)}.ps p{margin:6px 0 0}
+.os{display:grid;gap:10px}
+.op{display:flex;gap:14px;align-items:center;text-align:left;width:100%;background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:14px 16px;transition:.2s}
+.op i{flex:none;width:32px;height:32px;border-radius:50%;background:var(--lav);color:var(--p);display:grid;place-items:center;font:700 14px var(--f);font-style:normal}
+.op:hover:not(:disabled){border-color:var(--p)}
+.op.ok{border-color:var(--ok);background:var(--okb)}.op.ok i{background:var(--ok);color:#fff}.op.no{border-color:var(--no);background:var(--nob)}.op.no i{background:var(--no);color:#fff}
+.in,textarea{width:100%;padding:14px 16px;border-radius:16px;border:1.5px solid var(--line);background:var(--card);font-size:16px;margin-bottom:12px}
+textarea{min-height:90px;resize:vertical}.in:focus,textarea:focus{border-color:var(--p);outline:0}
+.ans{min-height:54px;border:2px dashed var(--line);border-radius:16px;padding:10px 14px;font-weight:700;margin-bottom:12px}
+.tks{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.tkb{border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:10px 18px;font-weight:700}.tkb:disabled{opacity:.35}
+.fb{margin:18px 0 12px;padding:16px 18px;border-radius:20px;font-size:14.5px}.fb b{font:700 18px var(--f)}.fb p{margin:8px 0 0}.fb u{text-decoration:none;font-weight:800}
+.fb.g{background:var(--okb);color:#0a5a40}.fb.b{background:var(--nob);color:#7d1a2f}
+@media(prefers-color-scheme:dark){.fb.g{color:#7EE6B8}.fb.b{color:#FFA3B5}}
+.btn{border:0;border-radius:999px;padding:14px 28px;font-weight:800;background:linear-gradient(135deg,var(--p),var(--pd));color:#fff;min-height:50px;box-shadow:0 16px 28px -16px var(--p)}
+.btn.s{background:var(--card);color:var(--hd);border:1.5px solid var(--line);box-shadow:none}
+.ac{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:18px}
+.ring{--v:0;width:170px;height:170px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--gold) calc(var(--v)*1%),var(--line) 0)}
+.ring b{display:grid;place-items:center;width:136px;height:136px;border-radius:50%;background:var(--bg);font:800 48px var(--f)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:18px 0}
+.stats div{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:14px 8px}.stats b{display:block;font:800 26px var(--f)}.stats small{color:var(--mu);font-weight:700}
+.sh{font:800 18px var(--f);text-align:left;margin:26px 0 10px}
+.wi,.cl{text-align:left;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 16px;margin-bottom:12px;font-size:14px}.wt{font-weight:700;margin-bottom:8px}.cl{background:var(--okb);border-color:rgba(15,127,90,.3)}.cl small{font-weight:800;color:var(--ok)}.cl b{display:block}.cl p,.wi p{margin:4px 0 0;color:var(--mu)}
+.ms{text-align:left;margin-bottom:12px;font-size:14px;font-weight:700}.ms small{color:var(--mu);font-weight:600}.ms .bar{background:var(--line);height:10px;margin-top:4px}.ms .bar i{background:linear-gradient(90deg,var(--p),var(--gold))}.ms.lo .bar i{background:var(--no)}
+.chip{border:1px solid var(--line);background:var(--lav);border-radius:999px;padding:7px 14px;font-weight:700;font-size:13px;color:var(--hd);margin-top:6px}.chip:hover{border-color:var(--p)}
+.cg{background:linear-gradient(135deg,#2D1478,#5B2BD0);color:#fff;border-radius:22px;padding:16px 18px;margin:14px 0;text-align:left}
+.cnt{font-size:12.5px;color:var(--mu);margin:-6px 0 8px}
+@media(max-width:560px){.tbn{display:none}.tile{padding:14px}.vg{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+#cont{width:100%;background:#F3DFAE;color:#2D1478;box-shadow:none}.ans{display:flex;flex-wrap:wrap;gap:8px}.ans .tkb:disabled{opacity:1}.btn:active,.tkb:active{transform:scale(.97)}
+</style>
+</head>
+<body>
+<header class="bn"><span class="mk">A</span><span><b>AURELIA ACADEMY</b><small>IELTS Band 3.5 · Foundation</small></span></header>
+<div id="app"></div>
+<footer class="ft"><span class="mk">A</span><span><b>Aurelia Academy</b> · English Excellence Program</span></footer>
+<script>
+const $=s=>document.querySelector(s),app=$("#app"),KEY="aurelia-ielts35-svp-v2";
+let st={n:"",v:{},d:{},r:{},o:[],w:{}};
+try{Object.assign(st,JSON.parse(localStorage.getItem(KEY)))}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const sh=a=>{a=[...a];for(let i=a.length;i>1;){const j=Math.floor(Math.random()*i--);[a[i],a[j]]=[a[j],a[i]]}return a};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const nz=s=>s.replace(/[’‘]/g,"'").replace(/\b(does|do|is|are)n't\b/gi,"$1 not").replace(/\bI'm\b/gi,"I am").replace(/\b(he|she)'s\b/gi,"$1 is").replace(/[,;.!?]/g," ").replace(/\s+/g," ").trim().toLowerCase();
+const same=(a,v,strict)=>strict?a===v.trim().replace(/\s+/g," "):nz(a)===nz(v);
+const bi=(en,vi)=>`<div class="bi"><p>${en}</p><p class="vi"><b>VI</b>${vi}</p></div>`;
+const T={sv:"Simple sentences (S–V–O)",tb:"The verb to be",ps:"Present simple",fa:"Frequency adverbs & punctuation",vc:"Topic vocabulary",rd:"Reading: True / False / Not Given"};
+const IL={sv:"Grammatical Range & Accuracy",tb:"Grammatical Range & Accuracy",ps:"Grammatical Range & Accuracy",fa:"Grammatical Range & Accuracy",vc:"Lexical Resource",rd:"IELTS Reading"};
+const TL={sv:1,tb:1,ps:1,fa:1,vc:2,rd:1};
+const TIP={sv:"Review Lesson 1. Build every sentence as Subject + Verb + Object.",tb:"Review Lesson 2. Always put am / is / are before an adjective.",ps:"Review Lessons 3–4. Add -s/-es for he / she / it. Use does / doesn't + base verb.",fa:"Review Lesson 5. Usually / rarely go before the verb but after be. Check capitals and full stops.",vc:"Review the Vocabulary page. Say each word aloud and use its collocation.",rd:"Review Lesson 6. Find the sentence in the text. NOT GIVEN means the text does not say it."};
+const S=[["Learning Objectives","Know your targets and self-check"],["Knowledge","6 short lessons · English + Vietnamese"],["Vocabulary","14 words · IPA · collocations"],["Guided Practice","16 questions · score 80% or more"],["Application","IELTS Speaking Part 1 · 8 questions"],["Final Assessment","20 questions · score out of 100"],["Learning Report","Strengths, gaps and next steps"]];
+const O=[["Build simple sentences with the pattern Subject + Verb + Object.","Đặt câu đơn theo cấu trúc Chủ ngữ + Động từ + Tân ngữ."],["Use am / is / are correctly, especially before adjectives.","Dùng đúng am / is / are, nhất là trước tính từ."],["Use the present simple: add -s/-es for he / she / it; use do / does and don't / doesn't.","Dùng thì hiện tại đơn: thêm -s/-es với he / she / it; dùng do / does và don't / doesn't."],["Place frequency adverbs correctly. Use capital letters, commas and full stops.","Đặt trạng từ tần suất đúng vị trí; dùng đúng chữ hoa, dấu phẩy, dấu chấm."],["Say and write 8–10 simple sentences about yourself, your family and your routine.","Nói và viết 8–10 câu đơn về bản thân, gia đình và thói quen hằng ngày."]];
+const K=[
+["1 · Simple sentence: S + V + O","A simple sentence has a Subject (S), a Verb (V) and often an Object (O). Time words go at the end. Know the 8 parts of speech: noun, verb, adjective, adverb, preposition, conjunction, pronoun, article.","Câu đơn có chủ ngữ (S), động từ (V) và thường có tân ngữ (O). Từ chỉ thời gian đứng cuối câu. Cần nhận biết 8 từ loại: danh từ, động từ, tính từ, trạng từ, giới từ, liên từ, đại từ, mạo từ.","I like coffee every morning.","✗ Like coffee every morning. (no subject) → ✓ I like coffee every morning.","Speaking Part 1: “What do you like to drink?” → “I like tea in the morning.”"],
+["2 · The verb to be: am / is / are","Use <b>am</b> with I; <b>is</b> with he, she, it and singular nouns; <b>are</b> with you, we, they and plural nouns. To be is required before an adjective. Negative: add not. Question: put to be first.","Dùng am với I; is với he, she, it và danh từ số ít; are với you, we, they và danh từ số nhiều. Trước tính từ bắt buộc có to be. Phủ định: thêm not. Nghi vấn: đưa to be lên đầu câu.","She is very tall. · She is not tall. · Is she tall?","✗ She very tall. → ✓ She is very tall.","Describing people: “My sister is tall and friendly.”"],
+["3 · Present simple: he / she / it","Use the present simple for habits and facts. Use the base verb with I, you, we, they. With he, she, it add -s or -es (go → goes, watch → watches, wash → washes). The ending sounds /s/ after voiceless sounds (stops), /z/ after voiced sounds (plays, cleans) and /ɪz/ after hissing sounds (washes).","Dùng hiện tại đơn cho thói quen và sự thật. Với he, she, it thêm -s/-es. Đuôi đọc /s/ sau âm vô thanh, /z/ sau âm hữu thanh, /ɪz/ sau âm xuýt.","He goes to school by bike every day.","✗ He go to school. → ✓ He goes to school.","Examiners notice verb forms: “My father works in a bank.”"],
+["4 · Negatives, questions and Wh- words","Use do / does + base verb. Does / doesn't already shows he / she / it, so never add -s to the main verb. Wh- words: what, where, when, why, who, how. Do not mix them up: be goes with adjectives (She is kind); do / does goes with action verbs (She works).","Dùng do / does + động từ nguyên thể. Vì does / doesn't đã thể hiện ngôi he / she / it nên động từ chính không thêm -s. Từ hỏi Wh-: what, where, when, why, who, how. Đừng nhầm: be đi với tính từ; do / does đi với động từ hành động.","Does your mother cook dinner every evening? · He doesn't work on Sundays.","✗ Does your mother cooks…? · My father don't work. → ✓ Does your mother cook…? · My father doesn't work.","Part 1 questions use these words: “Where do you live?” “What time do you usually wake up?”"],
+["5 · Frequency adverbs and punctuation","Usually, often and rarely go before an action verb but after to be. Phrases like every day or on Sundays go at the end (or the start) of a sentence. Start with a capital letter, write names with capitals and end with a full stop.","Usually, often, rarely đứng trước động từ thường và sau to be. Cụm every day, on Sundays đứng cuối (hoặc đầu) câu. Viết hoa đầu câu và tên riêng, kết thúc bằng dấu chấm.","My sister is usually late for school. · We have dinner together every day.","✗ My sister usually is late. → ✓ My sister is usually late.","Daily routine: “I usually wake up at 6:00 a.m.”"],
+["6 · IELTS Reading: True / False / Not Given","<b>TRUE</b> = the text says the same. <b>FALSE</b> = the text says the opposite. <b>NOT GIVEN</b> = the text does not say it. Find the key words, read that sentence, then decide. Do not use your own ideas.","TRUE = bài đọc nói đúng như vậy. FALSE = bài đọc nói ngược lại. NOT GIVEN = bài đọc không đề cập. Tìm từ khóa, đọc câu liên quan rồi quyết định; không dùng suy đoán của riêng mình.","Text: “I live in a small house.” → “Minh lives in a big house.” = FALSE","✗ Choosing FALSE when the text is silent. → ✓ If the text never says it, choose NOT GIVEN.","In IELTS Reading, these questions usually follow the order of the text."]];
+const V=[["Yourself","Speaking Part 1: Work or study, Hobbies",[["job","n.","/dʒɒb/","nghề nghiệp","She is a teacher. That is her job.","full-time job"],["hobby","n.","/ˈhɒbi/","sở thích","Reading is my favorite hobby.","favorite hobby"],["tall","adj.","/tɔːl/","cao","He is very tall.","tall and thin"],["kind","adj.","/kaɪnd/","tốt bụng","She is kind to everyone.","kind to"],["friendly","adj.","/ˈfrendli/","thân thiện","He has a friendly personality.","friendly personality"]]],
+["Family","Speaking Part 1: Family, Home",[["relative","n.","/ˈrelətɪv/","họ hàng","My uncle is a relative.","visit relatives"],["neighbour","n.","/ˈneɪbə/","hàng xóm","Mr. Nam is a friendly neighbour.","friendly neighbour"],["grandparents","n.","/ˈɡrænpeərənts/","ông bà","We visit our grandparents every Sunday.","visit grandparents"],["helpful","adj.","/ˈhelpfl/","hay giúp đỡ","My mother is helpful.","helpful to"]]],
+["Daily routine","Speaking Part 1: Daily routine",[["wake up","v.","/weɪk ʌp/","thức dậy","I usually wake up at 6:00 a.m.","wake up at 6:00"],["commute","v.","/kəˈmjuːt/","đi lại (nhà – nơi làm việc)","My father commutes by motorbike.","commute to work"],["cook","v.","/kʊk/","nấu ăn","She cooks dinner early.","cook dinner"],["usually","adv.","/ˈjuːʒuəli/","thường xuyên","They usually walk to the park.","usually + verb"],["rarely","adv.","/ˈreəli/","hiếm khi","He rarely eats fast food.","rarely + verb"]]]];
+const PS={m:"Hello! My name is Minh, and I am fourteen years old. I live with my parents and my younger brother in a small house near the city center. Our neighbours are very kind. My dad is an engineer, and he commutes to work by motorbike every morning. My mom is a nurse, and she is very busy, so she usually cooks dinner early. My brother is in grade 6. He is short, funny, and helpful. After dinner, I usually do my homework, and my parents watch TV. On Sundays, our family often visits our grandparents. We talk, eat lunch together, and have a good time.",
+l:"My name is Lan. I am fifteen years old, and I live in Da Nang with my grandparents. My grandmother is kind and helpful. She cooks breakfast every morning. My grandfather is a taxi driver. He often drinks tea in the garden. I usually walk to school with my neighbour, Mai. After school, I do my homework and help my grandmother. On Saturdays, I visit my cousins."};
+const TF=["TRUE","FALSE","NOT GIVEN"];
+// [id, tag, type(mc|ty|od), prompt, options|tokens, answer, explanation, passage]
+const P=[
+["p1","sv","mc","In “She has a small garden”, what part of speech is <b>small</b>?",["Noun","Adjective","Preposition","Conjunction"],1,"<i>Small</i> describes the noun <i>garden</i>, so it is an adjective."],
+["p2","sv","mc","Which sentence follows the pattern Subject + Verb + Object?",["Reads every night.","My brother reads books.","Very tall and friendly.","In the garden."],1,"<i>My brother</i> (S) + <i>reads</i> (V) + <i>books</i> (O)."],
+["p3","tb","mc","My parents ___ teachers, and my sister ___ a student.",["is / are","are / am","are / is","am / is"],2,"<i>My parents</i> is plural → <i>are</i>. <i>My sister</i> is singular → <i>is</i>."],
+["p4","ps","mc","___ your father work in an office?",["Do","Does","Is","Are"],1,"<i>Work</i> is an action verb and <i>your father</i> = he, so use <i>Does</i>."],
+["p5","ps","mc","Tom ___ play football on Mondays. He stays at home.",["don't","isn't","doesn't","aren't"],2,"Tom = he, and <i>play</i> is an action verb, so use <i>doesn't</i>."],
+["p6","ps","mc","Which word ends with the sound /ɪz/?",["cooks","lives","washes","works"],2,"After the hissing sound /ʃ/, add -es and say /ɪz/: <i>washes</i>."],
+["p7","ps","ty","Fill the gap with the correct form: My brother ___ (watch) TV every evening.","","watches","Verbs ending in -ch take -es: <i>watches</i>."],
+["p8","tb","ty","Fill the gap with <i>am</i>, <i>is</i> or <i>are</i>: My sister ___ very tall and friendly.","","is","<i>My sister</i> = she, so use <i>is</i>."],
+["p9","sv","od","Reorder the words to make a simple sentence:",["like","coffee","morning","I","every"],"I like coffee every morning.","S = I, V = like, O = coffee. The time phrase <i>every morning</i> goes at the end."],
+["p10","fa","od","Reorder the words:",["usually","is","My","late","sister","for","school"],"My sister is usually late for school.","<i>Usually</i> goes after <i>is</i>."],
+["p11","tb","ty","Find the error and rewrite the sentence: <b>She very tall and has long black hair.</b>","","She is very tall and has long black hair.","<i>To be</i> is missing before the adjective <i>tall</i>."],
+["p12","ps","ty","Find the error and rewrite the sentence: <b>Does your mother cooks dinner every evening?</b>","","Does your mother cook dinner every evening?","After <i>Does</i>, use the base verb: <i>cook</i>."],
+["p13","ps","mc","Situation: a classmate asks, “What does your father do?” Choose the best answer.",["He drive a bus.","He is a driver.","He are a driver.","She is a driver."],1,"Use <i>is</i> after <i>he</i>. <i>He drive</i> needs -s, <i>he are</i> is wrong and your father is <i>he</i>, not <i>she</i>."],
+["p14","vc","mc","Mr. Nam lives next to our house. He is a friendly ___.",["neighbour","relative","hobby","job"],0,"A person who lives next door is a <i>neighbour</i>."],
+["p15","rd","mc","Minh lives in a big house far from the city center.",TF,1,"The text says <i>a small house near the city center</i>, so the statement is FALSE.","m"],
+["p16","rd","mc","Minh's dad plays badminton every Sunday afternoon.",TF,2,"The text does not mention badminton, so choose NOT GIVEN.","m"]];
+const A=[
+["a1","ps","ty","Make the sentence negative: <b>My cousin drinks tea in the afternoon.</b>","","My cousin doesn't drink tea in the afternoon.|My cousin does not drink tea in the afternoon.","Third person singular: <i>doesn't</i> + base verb (no -s)."],
+["a2","ps","ty","Ask a Wh- question about the underlined words: <b>My brother studies English <u>at school</u>.</b>","","Where does your brother study English?|Where does he study English?","Place → <i>Where</i> + does + subject + base verb."],
+["a3","tb","od","Describe Lan. Reorder the words:",["friendly","and","Lan","short","is"],"Lan is friendly and short.","Use <i>to be</i> (is) between the subject and the adjectives."],
+["a4","sv","od","Talk about your routine. Reorder the words:",["read","books","before","I","bed"],"I read books before bed.","S = I, V = read, O = books, time phrase = <i>before bed</i>."],
+["a5","fa","ty","Add <i>every day</i> to the sentence: <b>We have dinner together.</b>","","We have dinner together every day.|Every day we have dinner together.","Frequency phrases go at the end (or the start) of the sentence."],
+["a6","fa","ty","Correct the capital letters and punctuation: <b>my brother lan lives in da nang and he is very friendly</b>","","My brother Lan lives in Da Nang, and he is very friendly.|My brother Lan lives in Da Nang and he is very friendly.|My brother, Lan, lives in Da Nang, and he is very friendly.","Use capitals for the first word and names (<i>Lan, Da Nang</i>). End with a full stop."],
+["a7","vc","ty","IELTS Speaking Part 1. Examiner: “What time do you usually wake up?” Complete your answer: I usually ___ at 6:00 a.m.","","wake up","After <i>I</i>, use the base verb: <i>wake up</i>."],
+["a8","ps","ty","IELTS Speaking Part 1. Examiner: “Does your brother live with you?” Complete: Yes, he ___ (live) with me.","","lives","He = third person singular, so add -s: <i>lives</i>."]];
+const F=[
+["f1","vc","mc","My uncle is a very nice ___. He always helps our family.",["relative","hobby","job","neighbour"],0,"An uncle is a family member: a <i>relative</i>."],
+["f2","vc","mc","My father has to ___ 25 kilometers to his office every morning.",["cook","commute","wake up","relative"],1,"Travelling between home and work every day is to <i>commute</i>."],
+["f3","vc","ty","Write the correct form of the word: She is a hard-working ___ (work) at a local bank.","","worker","After <i>a</i> and an adjective, use a noun for a person: <i>worker</i>."],
+["f4","vc","mc","Our new classmate is very ___ to everyone in the class.",["tall","kind","job","hobby"],1,"<i>Kind to</i> everyone is a good personality. <i>Tall</i> does not fit with <i>to everyone</i>."],
+["f5","tb","mc","I ___ a student, and my parents ___ teachers.",["am / are","is / are","am / is","are / are"],0,"<i>I</i> → <i>am</i>. <i>My parents</i> is plural → <i>are</i>."],
+["f6","ps","mc","They ___ their room every Saturday morning.",["clean","cleans","cleaning","is clean"],0,"<i>They</i> is plural, so use the base verb: <i>clean</i>."],
+["f7","ps","mc","Which word ends with the sound /s/?",["plays","stops","goes","cleans"],1,"After the voiceless sound /p/, the -s is pronounced /s/: <i>stops</i>."],
+["f8","ps","mc","___ is that tall man next to your mother? – He is my uncle.",["Who","What","How","Where"],0,"The answer is a person, so ask with <i>Who</i>."],
+["f9","ps","mc","My mother ___ like fast food.",["don't","doesn't","isn't","aren't"],1,"<i>My mother</i> = she, so use <i>doesn't</i> + base verb."],
+["f10","fa","mc","Which sentence is correct?",["My sister usually is late.","My sister is usually late.","My sister late is usually.","Usually my sister late is."],1,"A frequency adverb goes after <i>to be</i>: <i>is usually late</i>."],
+["f11","fa","mc","My brother ___ eats fast food because he wants to stay healthy.",["usually","every day","rarely","often"],2,"He wants to be healthy, so he <i>rarely</i> (almost never) eats fast food."],
+["f12","tb","ty","Find the error and rewrite the sentence: <b>I am a student, my sister are a nurse.</b>","","I am a student, and my sister is a nurse.|I am a student. My sister is a nurse.","<i>My sister</i> is singular → <i>is</i>. Join two sentences with <i>and</i> or use a full stop."],
+["f13","ps","ty","Find the error and rewrite the sentence: <b>He go to school by bike every day.</b>","","He goes to school by bike every day.","Third person singular: <i>go</i> → <i>goes</i>."],
+["f14","sv","od","Reorder the words to make a negative sentence:",["doesn't","My","cousin","tea","drink"],"My cousin doesn't drink tea.","S = My cousin, doesn't + base verb (drink), O = tea."],
+["f15","ps","ty","Use <i>When</i> to ask about the time: <b>My mother cooks dinner in the evening.</b>","","When does your mother cook dinner?|When does she cook dinner?","Time → <i>When</i> + does + subject + base verb."],
+["r1","rd","mc","Lan lives with her parents.",TF,1,"The text says she lives <i>with my grandparents</i>, so the statement is FALSE.","l"],
+["r2","rd","mc","Lan's grandmother cooks breakfast in the morning.",TF,0,"The text says <i>She cooks breakfast every morning</i>: TRUE.","l"],
+["r3","rd","mc","Lan's grandfather likes football.",TF,2,"The text does not say what he likes to play or watch: NOT GIVEN.","l"],
+["r4","rd","mc","Lan usually walks to school alone.",TF,1,"The text says she walks <i>with my neighbour, Mai</i>, so she is not alone: FALSE.","l"],
+["r5","rd","mc","Lan visits her cousins on Saturdays.",TF,0,"The text says <i>On Saturdays, I visit my cousins</i>: TRUE.","l"]];
+const ALT={a3:"Lan is short and friendly.",p9:"Every morning I like coffee.",a4:"Before bed I read books.",p11:"She is very tall and she has long black hair.",a6:"My brother, Lan, lives in Da Nang and he is very friendly.",f12:"I am a student, but my sister is a nurse."};
+[...P,...A,...F].forEach(q=>{if(ALT[q[0]])q[5]+="|"+ALT[q[0]]});
+const dn=i=>i<3?!!st.v[i]:i===3?st.d[3]>=80:i===4?st.d[4]>=80:i===5?st.d[5]!=null:false;
+const cp=()=>Math.round([0,1,2,3,4,5].filter(dn).length/6*100);
+const ring=(v,t)=>`<div class="ring" style="--v:${v}"><b>${t}</b></div>`;
+const lvl=f=>f>=80?"Secure at Band 3.5 level":f>=60?"Developing: review your weak areas":"Foundation: revise the lessons and try again";
+function home(){document.body.className="";
+  const c=[0,1,2,3,4,5,6].findIndex(i=>!dn(i)),p=cp();
+  app.innerHTML=`<section class="hero"><span class="br">IELTS BAND 3.5 · FOUNDATION</span><h1>Simple Sentences<br><i>To Be &amp; Present Simple</i></h1><p>Talk and write about yourself, your family and your daily routine: the topics of IELTS Speaking Part 1. Learn, practise, test yourself and get a clear report.</p><div class="card"><input id="nm" placeholder="Enter your full name" value="${esc(st.n||"")}" maxlength="40" aria-label="Full name"><div class="rk">Your progress<b>${p}%</b><div class="bar"><i style="width:${p}%"></i></div></div><button class="btn" id="cont">${p?"Continue":"Start"}: ${S[c][0]}</button></div></section><div class="map">${S.map((s,i)=>{const u=i===0||dn(i-1),d=dn(i),sc=st.d[i];return `<button class="tile${i===c?" nx":""}${u?"":" lk"}${d?" dn":""}${i===5?" fin":""}" data-i="${i}" ${u?"":"disabled"}><span class="tn">${!u?"🔒":d?"✓":i+1}</span><span><b>${s[0]}</b><small>${s[1]}</small></span><span class="sr">${sc!=null&&i>2&&i<6?sc+"%":""}</span></button>`}).join("")}<button class="rs" id="rs">Reset all progress</button></div>`;
+  $("#nm").oninput=e=>{st.n=e.target.value;save()};
+  app.onclick=e=>{if(e.target.id==="rs"){const t=e.target;if(t.dataset.sure){st={n:st.n,v:{},d:{},r:{},o:[],w:{}};save();home()}else{t.dataset.sure=1;t.textContent="Tap again to erase all progress"}return}if(e.target.id==="cont"){openStage(c);return}const b=e.target.closest(".tile");if(b&&!b.disabled)openStage(+b.dataset.i)}}
+function openStage(i){
+  if(i<3)lesson(i);
+  else if(i===3)intro(3,"Answer 16 questions: identify, choose, fill in, reorder, correct errors, complete situations and read short texts. You get feedback after every answer. Score 80% or more to unlock the next step.","Trả lời 16 câu: nhận diện, chọn đáp án, điền từ, sắp xếp, sửa lỗi, hoàn thành tình huống và đọc hiểu ngắn. Có phản hồi ngay sau mỗi câu. Đạt từ 80% để mở khóa bước tiếp theo.",()=>run(P,"Guided Practice",3));
+  else if(i===4)application();
+  else if(i===5)intro(5,"A 20-question test: vocabulary, grammar and reading. Each question is worth 5 points, so the total is 100. Your best score is saved and used in your report.","Bài kiểm tra 20 câu: từ vựng, ngữ pháp và đọc hiểu. Mỗi câu 5 điểm, tổng 100 điểm. Điểm cao nhất được lưu và dùng cho báo cáo.",()=>run(F,"Final Assessment",5));
+  else report()}
+function shell(inner,left){document.body.className="q";app.innerHTML=`<header class="tb"><span class="mk">A</span><span class="tbn">AURELIA ACADEMY</span><button class="bk" id="hm" aria-label="Back to map">←</button><div class="pg"><i style="width:${left==null?cp():left}%"></i></div><span class="cbx">${left==null?cp()+"%":""}</span></header><div class="qc">${inner}</div>`;scrollTo(0,0)}
+function intro(i,en,vi,fn){shell(`<div class="mt">STEP ${i+1} / 7</div><h2 class="big">${S[i][0]}</h2>${bi(en,vi)}<div class="ac"><button class="btn" id="go">Start</button><button class="btn s" id="hm">Back to map</button></div>`);
+  app.onclick=e=>{const b=e.target.closest("button");if(!b)return;if(b.id==="hm")home();else if(b.id==="go")fn()}}
+function lesson(i){let h="";const il=t=>`<p class="il"><b>IELTS link ·</b> ${t}</p>`,spk="speechSynthesis" in window;
+  if(i===0)h=bi("By the end of this unit you can do the five things below. Tick each target when you feel confident.","Sau chuyên đề này, em có thể làm 5 việc dưới đây. Tích vào mục em đã tự tin.")+O.map((t,k)=>`<label class="ck"><input type="checkbox" data-k="${k}" ${st.o.includes(k)?"checked":""}>${bi(t[0],t[1])}</label>`).join("")+il("Speaking Part 1 asks about yourself, your family and your daily life. Target: clear, simple sentences with few basic errors.");
+  if(i===1)h=bi("Six short lessons. Each has an English explanation, a Vietnamese translation, an example, a common error and an IELTS link.","Sáu bài học ngắn. Mỗi bài có giải thích tiếng Anh, bản dịch tiếng Việt, ví dụ, lỗi thường gặp và liên hệ IELTS.")+K.map(([t,en,vi,x,e,l])=>`<div class="gd"><h3>${t}</h3>${bi(en,vi)}<p class="gx">Example: <i>${x}</i></p><p class="er">${e}</p>${il(l)}</div>`).join("");
+  if(i===2)h=bi("14 key words in three topics. Say each word aloud, learn its collocation and copy the example.","14 từ khóa theo ba chủ đề. Đọc to từng từ, học collocation và bắt chước ví dụ.")+V.map(([t,l,w])=>`<h3 class="sh">${t}</h3>${il(l)}<div class="vg" style="margin-top:10px">${w.map(([a,b,c,d,x,y])=>`<div class="vw"><b>${a}</b> <em>${b}</em> <small>${c}</small>${spk?`<button class="sp" data-s="${a}. ${x}" aria-label="Listen to ${a}">🔊</button>`:""}<p>${d}</p><p><i>${x}</i></p><p>Collocation: <b style="font-size:14px">${y}</b></p></div>`).join("")}</div>`).join("");
+  shell(`<div class="mt">STEP ${i+1} / 7</div><h2 class="big">${S[i][0]}</h2>${h}<div class="ac"><button class="btn" id="ok">Complete &amp; continue</button></div>`);
+  app.onchange=e=>{const k=+e.target.dataset.k;if(e.target.type==="checkbox"){st.o=st.o.filter(x=>x!==k);if(e.target.checked)st.o.push(k);save()}};
+  app.onclick=e=>{const b=e.target.closest("button");if(!b)return;
+    if(b.dataset.s){try{const u=new SpeechSynthesisUtterance(b.dataset.s);u.lang="en-GB";u.rate=.9;speechSynthesis.cancel();speechSynthesis.speak(u)}catch(x){}}
+    else if(b.id==="hm")home();else if(b.id==="ok"){st.v[i]=1;save();openStage(i+1)}}}
+function application(){
+  const W=[["Tell me about yourself.","Part 1 · Personal information","My name is … I am … years old. I live in …"],["Tell me about your family.","Part 1 · Family","My father is … My mother is … She / He usually …"],["Describe your daily routine.","Part 1 · Daily routine","I usually wake up at … I often … every day."],["Mini paragraph: 8–10 simple sentences.","Writing practice","Use to be + adjective, he / she + verb-s and two frequency adverbs."]];
+  shell(`<div class="mt">STEP 5 / 7</div><h2 class="big">Application</h2>${bi("Write your own answers to IELTS Speaking Part 1 questions. Use the patterns from the lessons. Your writing is saved on this device. Then complete 8 questions (80% to pass).","Viết câu trả lời của riêng em cho các câu hỏi IELTS Speaking Part 1, dùng các cấu trúc đã học. Bài viết được lưu trên thiết bị này. Sau đó làm 8 câu luyện tập (đạt 80%).")}${W.map(([t,l,h],k)=>`<div class="gd"><h3>${t}</h3><p class="il"><b>${l}</b> · Starter: <i>${h}</i></p><textarea data-w="${k}" placeholder="Write here…">${esc(st.w[k]||"")}</textarea>${k===3?`<div class="cnt" id="cnt"></div>`:""}</div>`).join("")}<div class="tip il"><b>Self-check:</b> capital letters · to be before adjectives · -s/-es with he / she / it · at least two frequency adverbs · full stops.</div><div class="ac"><button class="btn" id="go">Start the 8 questions</button><button class="btn s" id="hm">Back to map</button></div>`);
+  const cnt=()=>{const n=(st.w[3]||"").split(/[.!?]+/).filter(s=>s.trim()).length,c=$("#cnt");if(c)c.textContent="Sentences: "+n+" (target 8–10)"};cnt();
+  app.oninput=e=>{if(e.target.dataset.w!==undefined){st.w[e.target.dataset.w]=e.target.value;save();cnt()}};
+  app.onclick=e=>{const b=e.target.closest("button");if(!b)return;if(b.id==="hm")home();else if(b.id==="go")run(A,"Application",4)}}
+function run(list,title,set){
+  const qs=sh(list).map(q=>({q,o:q[2]==="mc"?(q[7]?q[4].map((t,i)=>[t,i]):sh(q[4].map((t,i)=>[t,i]))):0}));
+  let i=0,ok=0,bad=[],dd=0,tk=[];
+  const sv=set>=0&&(st.run||={})[set];
+  if(sv&&sv.ids.length===qs.length){const by=Object.fromEntries(qs.map(x=>[x.q[0],x]));qs.splice(0,qs.length,...sv.ids.map(d=>by[d]));i=sv.i;ok=sv.ok;bad=sv.bad.map(d=>by[d].q)}
+  const val=q=>q[2]==="ty"?$("#in").value:tk.map(k=>q[4][k]).join(" ");
+  const draw=q=>{$("#as").innerHTML=tk.map(k=>`<button class="tkb" data-r="${k}" aria-label="Remove ${q[4][k]}">${q[4][k]}</button>`).join("")};
+  const show=()=>{const q=qs[i].q;dd=0;tk=[];
+    const body=q[2]==="mc"?`<div class="os">${qs[i].o.map((o,k)=>`<button class="op" data-k="${k}"><i>${"ABCD"[k]}</i><span>${esc(o[0])}</span></button>`).join("")}</div>`:q[2]==="ty"?`<input id="in" class="in" autocomplete="off" spellcheck="false" placeholder="Type your answer…" aria-label="Your answer"><button class="btn" id="ck">Check</button>`:`<div class="ans" id="as" aria-live="polite"></div><div class="tks">${sh(q[4].map((t,k)=>[t,k])).map(([t,k])=>`<button class="tkb" data-t="${k}">${t}</button>`).join("")}</div><div class="ac" style="margin:0 0 6px"><button class="btn s" id="cl">Clear</button><button class="btn" id="ck">Check</button></div>`;
+    shell(`<div class="mt">${title.toUpperCase()} · QUESTION ${i+1}/${qs.length} · ${T[q[1]].toUpperCase()}</div>${q[7]?`<div class="ps"><b>READ THE TEXT</b><p>${PS[q[7]]}</p></div>`:""}<h2>${q[3]}</h2>${body}<div id="fb"></div>`,i/qs.length*100);
+    $(".cbx").textContent=(i+1)+"/"+qs.length;$("#hm").id="ex";const n=$("#in");if(n){n.focus();n.onkeydown=e=>{if(e.key==="Enter")$("#ck").click()}}};
+  const done=(g,btn)=>{dd=1;const q=qs[i].q;st.r[q[0]]=g?1:0;if(g)ok++;else bad.push(q);if(set>=0)(st.run||={})[set]={ids:qs.map(x=>x.q[0]),i:i+1,ok,bad:bad.map(x=>x[0])};save();
+    document.querySelectorAll(".op").forEach((b,k)=>{b.disabled=true;if(qs[i].o[k][1]===q[5])b.classList.add("ok");else if(b===btn)b.classList.add("no")});
+    document.querySelectorAll("#ck,#cl,.tkb,#in").forEach(e=>e.disabled=true);
+    const c=q[2]==="mc"?q[4][q[5]]:q[5].split("|")[0];
+    $("#fb").innerHTML=`<div class="fb ${g?"g":"b"}" role="status"><b>${g?"Correct!":"Not quite. Let's fix it."}</b>${g?"":`<p>Correct answer: <u>${esc(c)}</u></p>`}<p>${q[6]}</p>${g&&q[2]==="ty"&&/[.?]$/.test(c)&&!/^[A-Z].*[.?!]$/.test($("#in").value.trim())?"<p>Tip: start with a capital letter and end with . or ?</p>":""}</div><div class="ac" style="justify-content:flex-start"><button class="btn" id="nx">${i+1<qs.length?"Next question":"See results"}</button></div>`;$("#nx").focus()};
+  const fin=()=>{document.body.className="";const n=qs.length,pc=Math.round(ok/n*100),pass=pc>=80;
+    if(set>=0){st.d[set]=Math.max(st.d[set]||0,pc);if(st.run)delete st.run[set];save()}
+    const nm=st.n?st.n+", ":"";
+    const msg=set===5?"Level: "+lvl(pc)+".":set<0?"This is your result for the retried questions.":pass?"Well done. The next step is unlocked.":"Below 80%. Read the explanations below and try again.";
+    app.innerHTML=`<div class="res">${ring(pc,pc)}<p><b>${nm}${ok}/${n} correct${set===5?" · Score "+pc+"/100":""}.</b> ${msg}</p><div class="stats"><div><b>${ok}</b><small>Correct</small></div><div><b>${bad.length}</b><small>Mistakes</small></div><div><b>${pc}%</b><small>Accuracy</small></div></div>${bad.length?`<h3 class="sh">Mistake analysis</h3>${bad.map(q=>`<article class="wi"><div class="wt">${q[3]}</div><div class="cl"><small>✓ CORRECT ANSWER</small><b>${esc(q[2]==="mc"?q[4][q[5]]:q[5].split("|")[0])}</b><p>${q[6]}</p></div></article>`).join("")}`:""}<div class="ac">${bad.length?`<button class="btn" id="rw">Retry ${bad.length} mistake${bad.length>1?"s":""}</button>`:""}${set===5?`<button class="btn" id="rp">View learning report</button>`:set>=0&&pass?`<button class="btn" id="go">Next step</button>`:""}<button class="btn s" id="rt">Start again</button><button class="btn s" id="hm">Back to map</button></div></div>`;scrollTo(0,0);
+    app.onclick=e=>{const b=e.target.closest("button");if(!b)return;
+      if(b.id==="hm")home();else if(b.id==="rt")run(list,title,set);else if(b.id==="rw")run(bad,"Retry mistakes",-1);else if(b.id==="rp")report();else if(b.id==="go")openStage(set+1)}};
+  app.onclick=e=>{const b=e.target.closest("button");if(!b)return;const q=qs[i]&&qs[i].q;
+    if(b.id==="ex"){home()}
+    else if(b.classList.contains("op")&&!dd)done(qs[i].o[+b.dataset.k][1]===q[5],b);
+    else if(b.dataset.t!==undefined&&!dd){tk.push(+b.dataset.t);b.disabled=true;draw(q)}
+    else if(b.dataset.r!==undefined&&!dd){tk=tk.filter(k=>k!==+b.dataset.r);$(`[data-t="${b.dataset.r}"]`).disabled=false;draw(q)}
+    else if(b.id==="cl"&&!dd){tk=[];$("#as").textContent="";document.querySelectorAll(".tkb").forEach(x=>x.disabled=false)}
+    else if(b.id==="ck"&&!dd){const v=val(q);if(!v.trim())return;done(q[5].split("|").some(a=>same(a,v,q[0]==="a6")),null)}
+    else if(b.id==="nx"){i++;i<qs.length?show():fin()}};
+  i<qs.length?show():fin()}
+function report(){document.body.className="";
+  const m={};[...P,...A,...F].forEach(q=>{if(q[0] in st.r){m[q[1]]=m[q[1]]||[0,0];m[q[1]][0]+=st.r[q[0]];m[q[1]][1]++}});
+  const ks=Object.keys(T).filter(k=>m[k]),pc=k=>Math.round(m[k][0]/m[k][1]*100),f=st.d[5],p=cp();
+  const strong=ks.filter(k=>pc(k)>=80),weak=ks.filter(k=>pc(k)<80);
+  app.innerHTML=`<div class="res"><div class="mt">STEP 7 / 7</div><h2 class="big" style="margin-bottom:14px">Learning Report</h2><div style="text-align:left">${bi("Your score, completion, strengths and a plan for what to review next.","Điểm số, mức hoàn thành, điểm mạnh và kế hoạch ôn tập tiếp theo.")}</div>${ring(f==null?0:f,f==null?"–":f)}<p><b>${st.n?st.n+", ":""}${f==null?"you have not taken the Final Assessment yet.":"Final score: "+f+"/100 · "+lvl(f)}</b></p>${p===100?`<div class="cg"><b>🎉 Congratulations! You completed this unit.</b><br>Keep reviewing the weak areas below to build a secure Band 3.5 foundation.</div>`:""}<div class="stats"><div><b>${f==null?"–":f}</b><small>Total score</small></div><div><b>${p}%</b><small>Completion</small></div><div><b>${strong.length}/${ks.length}</b><small>Secure areas</small></div></div>
+<h3 class="sh">Mastery by area</h3>${ks.length?ks.map(k=>`<div class="ms${pc(k)<80?" lo":""}">${T[k]} · ${pc(k)}% <small>(${IL[k]})</small><div class="bar"><i style="width:${pc(k)}%"></i></div></div>`).join(""):"<p>Complete a practice set to see your mastery.</p>"}
+<h3 class="sh">Secure knowledge</h3><p style="text-align:left">${strong.length?strong.map(k=>T[k]).join(" · "):"No area has reached 80% yet. Keep practising."}</p>
+<h3 class="sh">Needs more work · what to review</h3>${weak.length?weak.map(k=>`<article class="wi"><b>${T[k]} · ${pc(k)}%</b><p>${TIP[k]}</p><button class="chip" data-l="${TL[k]}">Open lesson</button></article>`).join(""):"<p style=\"text-align:left\">No weak areas. Excellent work!</p>"}
+<div class="ac"><button class="btn s" id="cp">Copy report for my teacher</button><button class="btn" id="rf">${f==null?"Take the Final Assessment":"Retake the Final Assessment"}</button><button class="btn s" id="hm">Back to map</button></div></div>`;scrollTo(0,0);
+  app.onclick=e=>{const b=e.target.closest("button");if(!b)return;if(b.id==="hm")home();else if(b.id==="cp"){const x=["Aurelia Academy · IELTS 3.5",st.n||"Student",`Final: ${f??"not taken"} · Completion: ${p}%`,...ks.map(k=>`${T[k]}: ${pc(k)}%`)].join("\n"),no=()=>b.textContent="Copy failed. Please take a screenshot.";navigator.clipboard?navigator.clipboard.writeText(x).then(()=>b.textContent="Copied. Paste it to your teacher.",no):no()}else if(b.id==="rf")dn(4)?run(F,"Final Assessment",5):home();else if(b.dataset.l)lesson(+b.dataset.l)}}
+document.addEventListener("keydown",e=>{const o=document.querySelectorAll(".op:not(:disabled)"),k="1234".indexOf(e.key);if(k>=0&&o[k]&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName))o[k].click()});
+home();
+</script>
+</body>
+</html>
